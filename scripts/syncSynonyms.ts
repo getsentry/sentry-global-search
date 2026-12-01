@@ -32,7 +32,7 @@ if (!process.env.ALGOLIA_ADMIN_KEY) {
 const client = algoliasearch('OOK48W9UCL', process.env.ALGOLIA_ADMIN_KEY);
 
 const yamlFile = path.join(__dirname, '..', 'config/algolia-synonyms.yml');
-const config = yaml.safeLoad(fs.readFileSync(yamlFile, 'utf8')) as Config;
+const config = yaml.load(fs.readFileSync(yamlFile, 'utf8')) as Config;
 
 const hash = (input: string) => {
   return createHash('sha1').update(input).digest('hex');
