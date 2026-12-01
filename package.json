@@ -36,7 +36,7 @@
     "@types/domhandler": "^2.4.2",
     "@types/dompurify": "^2.0.4",
     "@types/htmlparser2": "^3.10.3",
-    "@types/js-yaml": "^3.12.5",
+    "@types/js-yaml": "^4.0.9",
     "babel-loader": "^8.1.0",
     "buffer": "^6.0.3",
     "crypto-browserify": "^3.12.0",
